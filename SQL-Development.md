@@ -4,7 +4,7 @@
 
 The first draft of the database contains two tables the USER table and the LOAN table, the user table stores all the details about the user like name, email and password and the loan table stores the details of the loan the user has took out including its name and author and the dates of the loan.
 
-`CREATE TABLE User (
+` CREATE TABLE User (
 	user_ID INT NOT NULL,
 	first_name VARCHAR(30),
 	last_name VARCHAR(30),
@@ -12,7 +12,7 @@ The first draft of the database contains two tables the USER table and the LOAN 
 	password VARCHAR(50) NOT NULL,
 	PRIMARY KEY(user_ID)
 
-)`
+) `
 
 `CREATE TABLE Loan(
 	loan_ID INT NOT NULL,
